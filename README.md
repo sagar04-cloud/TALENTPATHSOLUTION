@@ -11,7 +11,7 @@
 
   <p align="center">
     <a href="https://talentpathsolutions.vercel.app" target="_blank">
-      <img src="https://img.shields.io/badge/🌐_Live_Demo-talentpathsolutions.vercel.app-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+      <img src="https://img.shields.io/badge/🌐_Live_Demo-talentpathsolutions.org-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
     </a>
     <a href="https://github.com/sagar04-cloud/TALENTPATHSOLUTION/actions/workflows/deploy.yml">
       <img src="https://img.shields.io/github/actions/workflow/status/sagar04-cloud/TALENTPATHSOLUTION/deploy.yml?branch=main&label=CI%20Build%20%26%20Deploy&style=for-the-badge&logo=githubactions&logoColor=white" alt="CI Status" />
