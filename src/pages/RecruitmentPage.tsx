@@ -72,8 +72,21 @@ export const RecruitmentPage = () => {
   return (
     <>
       <SEOHead
-        title="Recruitment & Manpower Services | Corporate Staffing Solutions"
-        description="Connect with qualified, pre-screened talent. Talent Path Solutions provides workforce staffing, graduate hiring, and corporate manpower services."
+        title="Corporate Recruitment & Graduate Placement Services in Bangalore | Talent Path Solutions"
+        description="Connect with qualified, pre-screened fresh graduates and entry-level talent in Bangalore. Talent Path Solutions provides verified corporate manpower and staffing solutions."
+        path="/recruitment"
+        keywords="recruitment services bangalore, corporate staffing bangalore, graduate hiring vijayanagar bangalore, manpower consultancy bangalore, talent recruitment solutions"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "Corporate Recruitment and Staffing Solutions",
+          "provider": {
+            "@type": "Organization",
+            "name": "Talent Path Solutions",
+            "url": "https://www.talentpathsolutions.org"
+          },
+          "areaServed": "Bengaluru, Karnataka"
+        }}
       />
 
       {/* Header with animated subtle floating glow */}

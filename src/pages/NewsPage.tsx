@@ -44,8 +44,17 @@ export const NewsPage = () => {
   return (
     <>
       <SEOHead
-        title="News & Insights | Educational Analysis & Career Guidance"
-        description="Read educational insights, distance degree updates, SSLC & PUC examination advice, and recruitment trends from Talent Path Solutions."
+        title="Education News & College Admission Updates in Bangalore | Talent Path Solutions"
+        description="Read the latest educational updates, university degree notifications, SSLC & PUC examination advice, and college admission insights in Bangalore."
+        path="/news"
+        keywords="bangalore college admission news, degree updates vijayanagar, sslc puc exam news, education insights bangalore, college admission alerts"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "CollectionPage",
+          "name": "Educational News & College Admission Insights",
+          "description": "Educational news, articles, and college admission guidelines from Talent Path Solutions.",
+          "url": "https://www.talentpathsolutions.org/news"
+        }}
       />
 
       {/* Header */}

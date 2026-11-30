@@ -42,8 +42,28 @@ export const SslcPucPage = () => {
   return (
     <>
       <SEOHead
-        title="SSLC & PUC Education Services | 10th & 12th Board Completion"
-        description="Complete your SSLC (10th) and PUC (12th) through recognized open schooling and private board programs with Talent Path Solutions."
+        title="Best SSLC & PUC Coaching & Board Admissions in Vijayanagar, Bangalore"
+        description="Complete your 10th (SSLC) and 12th (PUC) board education through recognized NIOS and state open boards in Vijayanagar, Bangalore. Fast-track admission, flexible study, and expert guidance at Talent Path Solutions."
+        path="/sslc-puc"
+        keywords="sslc coaching vijayanagar, puc admission vijayanagar bangalore, 10th 12th fail admission vijayanagar, nios admission center vijayanagar, open school vijayanagar bangalore, private sslc puc bangalore"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "EducationalOccupationalProgram",
+          "name": "SSLC & PUC Board Completion in Vijayanagar",
+          "description": "Recognized 10th and 12th board completion pathways for students and working candidates in Vijayanagar, Bangalore.",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "Talent Path Solutions",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Near Vijayanagar Metro Station, Chord Road",
+              "addressLocality": "Vijayanagar, Bengaluru",
+              "addressRegion": "Karnataka",
+              "postalCode": "560040",
+              "addressCountry": "IN"
+            }
+          }
+        }}
       />
 
       {/* Header with animated glowing ambient orbs */}

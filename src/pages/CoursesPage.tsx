@@ -75,8 +75,29 @@ export const CoursesPage = () => {
   return (
     <>
       <SEOHead
-        title="Courses & Programs | Undergraduate, Postgraduate, Flexible Degrees"
-        description="Browse accredited degree courses, undergraduate and master's programs, SSLC & PUC completion, and flexible distance education at Talent Path Solutions."
+        title="Best College Courses & Degree Admissions near Vijayanagar, Bangalore"
+        description="Browse top-ranked undergraduate and master's degree courses (BBA, BCA, B.Com, MBA, MCA) near Vijayanagar, Bangalore. Verified eligibility, flexible study modes, and trusted admissions counseling."
+        path="/courses"
+        keywords="best college courses near vijayanagar, degree admissions vijayanagar bangalore, bba admissions near vijayanagar, bca colleges vijayanagar, bcom courses near vijayanagar, mba colleges near vijayanagar, ug pg college admissions bangalore"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          "name": "Accredited College Degree Programs near Vijayanagar",
+          "itemListElement": filtered.slice(0, 10).map((prog, index) => ({
+            "@type": "ListItem",
+            "position": index + 1,
+            "item": {
+              "@type": "Course",
+              "name": prog.title,
+              "description": prog.short_description,
+              "provider": {
+                "@type": "Organization",
+                "name": "Talent Path Solutions",
+                "sameAs": "https://www.talentpathsolutions.org"
+              }
+            }
+          }))
+        }}
       />
 
       {/* Page Header with Ambient Floating Glow */}

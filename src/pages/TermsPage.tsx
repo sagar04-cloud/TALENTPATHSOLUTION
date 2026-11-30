@@ -5,8 +5,9 @@ export const TermsPage = () => {
   return (
     <>
       <SEOHead
-        title="Terms & Conditions"
+        title="Terms & Conditions | Talent Path Solutions"
         description="Terms and conditions governing the educational advisory and recruitment services of Talent Path Solutions."
+        path="/terms-conditions"
       />
 
       <section className="bg-brand-navy text-white py-14 relative">

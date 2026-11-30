@@ -5,8 +5,9 @@ export const PrivacyPolicyPage = () => {
   return (
     <>
       <SEOHead
-        title="Privacy Policy"
+        title="Privacy Policy | Talent Path Solutions"
         description="Read the Privacy Policy for Talent Path Solutions regarding student enquiry collection, consent, and data protection."
+        path="/privacy-policy"
       />
 
       <section className="bg-brand-navy text-white py-14 relative">

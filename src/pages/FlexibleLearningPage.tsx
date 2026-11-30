@@ -45,8 +45,21 @@ export const FlexibleLearningPage = () => {
   return (
     <>
       <SEOHead
-        title="Distance & Flexible Learning | UGC-Approved Degree Programs"
-        description="Earn accredited undergraduate and postgraduate degrees with flexible scheduling for working professionals at Talent Path Solutions."
+        title="Distance & Flexible Degree Colleges near Vijayanagar, Bangalore | UGC Approved"
+        description="Earn accredited UGC-DEB approved undergraduate and master's degrees with flexible study schedules in Vijayanagar, Bangalore. Ideal for working professionals and career switchers."
+        path="/flexible-learning"
+        keywords="distance education vijayanagar, flexible degree college near vijayanagar bangalore, distance bba mba vijayanagar, ugc approved distance colleges bangalore, online degree center vijayanagar"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "EducationalOccupationalProgram",
+          "name": "Distance & Flexible Degree Admissions near Vijayanagar",
+          "description": "UGC-DEB accredited flexible degree education programs for working professionals in West Bengaluru.",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "Talent Path Solutions",
+            "url": "https://www.talentpathsolutions.org/flexible-learning"
+          }
+        }}
       />
 
       {/* Header with animated glowing ambient orbs */}

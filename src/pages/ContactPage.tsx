@@ -75,8 +75,30 @@ export const ContactPage = () => {
   return (
     <>
       <SEOHead
-        title="Contact Us | Admissions, Career Advisory & Corporate Recruitment"
-        description="Connect with Talent Path Solutions. Submit degree admission enquiries, corporate recruitment requirements, book personalized career counseling, or visit our advisory center."
+        title="Contact College Admissions & Guidance Desk in Vijayanagar, Bangalore"
+        description="Connect with Talent Path Solutions near Vijayanagar Metro Station, Bangalore. Direct admission guidance for top colleges, career advisory, and corporate staffing."
+        path="/contact"
+        keywords="contact talent path solutions, college admission office vijayanagar bangalore, education counseling office vijayanagar, talent path solutions phone number, admissions desk vijayanagar"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "ContactPage",
+          "name": "Contact Talent Path Solutions",
+          "description": "Contact our educational counseling and college admissions advisory desk in Vijayanagar, Bangalore.",
+          "mainEntity": {
+            "@type": "LocalBusiness",
+            "name": "Talent Path Solutions",
+            "telephone": "+91-9738929550",
+            "email": "talentpathsolutions1@gmail.com",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Near Vijayanagar Metro Station, Chord Road",
+              "addressLocality": "Vijayanagar, Bengaluru",
+              "addressRegion": "Karnataka",
+              "postalCode": "560040",
+              "addressCountry": "IN"
+            }
+          }
+        }}
       />
 
       {/* Header with animated subtle floating glow */}

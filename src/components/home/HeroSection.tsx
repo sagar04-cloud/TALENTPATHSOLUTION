@@ -50,7 +50,7 @@ export const HeroSection = () => {
             >
               <span className="w-2 h-2 rounded-full bg-brand-blue animate-ping"></span>
               <span className="font-heading font-bold text-xs text-brand-blue tracking-wide">
-                Future-Focused Guidance
+                Best College Admissions • Vijayanagar, Bengaluru
               </span>
             </motion.div>
 
@@ -70,7 +70,7 @@ export const HeroSection = () => {
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl font-normal">
-              A modern educational and career guidance platform with accredited flexible degree options, clean pathways, and a fresh student-focused experience.
+              Your trusted pathway to the best colleges near Vijayanagar, Bangalore with accredited undergraduate & postgraduate degrees, SSLC & PUC completion, and flexible distance education.
             </p>
 
             {/* Pill CTAs matching the reference design */}

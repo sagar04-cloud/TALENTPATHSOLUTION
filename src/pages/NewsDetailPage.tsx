@@ -79,6 +79,26 @@ export const NewsDetailPage = () => {
       <SEOHead
         title={article.seo_title || article.title}
         description={article.seo_description || article.excerpt}
+        path={`/news/${article.slug}`}
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": article.title,
+          "description": article.excerpt,
+          "datePublished": article.created_at,
+          "author": {
+            "@type": "Person",
+            "name": article.author || "Talent Path Advisory Team"
+          },
+          "publisher": {
+            "@type": "Organization",
+            "name": "Talent Path Solutions",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.talentpathsolutions.org/logo.png"
+            }
+          }
+        }}
       />
 
       {/* Article Top Breadcrumb & Hero */}

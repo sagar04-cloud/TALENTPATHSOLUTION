@@ -43,8 +43,21 @@ export const AboutPage = () => {
   return (
     <>
       <SEOHead
-        title="About Us | Dedicated Education & Career Pathways"
-        description="Learn about Talent Path Solutions: our mission, values, student-centered educational guidance, flexible degree options, and professional recruitment services."
+        title="About Us | Leading College Admissions & Education Consultancy near Vijayanagar, Bangalore"
+        description="Learn about Talent Path Solutions in Vijayanagar, Bangalore. Our mission, values, student-centered college admissions, flexible degrees, and professional recruitment services."
+        path="/about"
+        keywords="about talent path solutions, educational consultancy vijayanagar, college admission consultants vijayanagar bangalore, education center west bangalore"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "AboutPage",
+          "name": "About Talent Path Solutions",
+          "description": "Educational consultancy and college admission advisory firm situated near Vijayanagar Metro Station in Bengaluru.",
+          "mainEntity": {
+            "@type": "EducationalOrganization",
+            "name": "Talent Path Solutions",
+            "url": "https://www.talentpathsolutions.org"
+          }
+        }}
       />
 
       {/* Hero Header with Animated Glowing Orbs */}

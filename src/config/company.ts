@@ -71,13 +71,13 @@ export const COMPANY_CONFIG: CompanyConfig = {
     recruitment: "talentpathsolutions1@gmail.com",
   },
   address: {
-    street: "Level 4, Corporate Heights, MG Road",
+    street: "Vijayanagar, West Bengaluru",
     city: "Bengaluru",
     state: "Karnataka",
     country: "India",
-    postalCode: "560001",
-    fullFormatted: "Level 4, Corporate Heights, MG Road, Bengaluru, Karnataka 560001",
-    googleMapsUrl: "https://maps.google.com/?q=Talent+Path+Solutions",
+    postalCode: "560040",
+    fullFormatted: "Vijayanagar, Near Vijayanagar Metro Station, Bengaluru, Karnataka 560040",
+    googleMapsUrl: "https://maps.google.com/?q=Talent+Path+Solutions+Vijayanagar+Bengaluru",
   },
   socialLinks: {
     linkedin: "https://www.linkedin.com/company/talent-path-solutions",
@@ -89,6 +89,6 @@ export const COMPANY_CONFIG: CompanyConfig = {
   analytics: {
     gaMeasurementId: "G-XXXXXXXXXX", // Replace with client's GA4 Measurement ID
   },
-  siteUrl: "https://talentpathsolutions.com",
+  siteUrl: "https://www.talentpathsolutions.org",
   operatingHours: "Monday – Saturday: 9:30 AM – 6:30 PM IST",
 };

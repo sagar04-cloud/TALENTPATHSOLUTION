@@ -47,8 +47,28 @@ export const CareerGuidancePage = () => {
   return (
     <>
       <SEOHead
-        title="Career Guidance & Counseling Services | Talent Path Solutions"
-        description="Receive 1-on-1 personalized career counseling, course selection roadmaps, and educational mentoring at Talent Path Solutions."
+        title="Best College Admissions Counseling & Career Guidance in Vijayanagar, Bangalore"
+        description="Receive 1-on-1 personalized college selection, career counseling, course roadmaps, and educational mentoring near Vijayanagar, Bangalore with Talent Path Solutions."
+        path="/career-guidance"
+        keywords="career guidance vijayanagar, college counseling near vijayanagar bangalore, education consultant vijayanagar, college admission advisor bangalore, degree course selection vijayanagar"
+        schema={{
+          "@context": "https://schema.org",
+          "@type": "Service",
+          "serviceType": "College Admissions Counseling and Career Advisory",
+          "provider": {
+            "@type": "EducationalOrganization",
+            "name": "Talent Path Solutions",
+            "address": {
+              "@type": "PostalAddress",
+              "streetAddress": "Near Vijayanagar Metro Station, Chord Road",
+              "addressLocality": "Vijayanagar, Bengaluru",
+              "addressRegion": "Karnataka",
+              "postalCode": "560040",
+              "addressCountry": "IN"
+            }
+          },
+          "areaServed": "Bengaluru, Karnataka"
+        }}
       />
 
       {/* Header with animated glowing background orbs */}
