@@ -10,7 +10,7 @@
   </p>
 
   <p align="center">
-    <a href="https://talentpathsolutions.vercel.app" target="_blank">
+    <a href="https://talentpathsolutions.org" target="_blank">
       <img src="https://img.shields.io/badge/🌐_Live_Demo-talentpathsolutions.org-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
     </a>
     <a href="https://github.com/sagar04-cloud/TALENTPATHSOLUTION/actions/workflows/deploy.yml">
