@@ -211,11 +211,25 @@ export const Footer = () => {
         </div>
 
         {/* Bottom copyright & legal compliance */}
-        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 space-y-4 sm:space-y-0">
-          <div className="flex items-center space-x-2">
-            <ShieldCheck className="w-4 h-4 text-emerald-400" />
+        <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <div className="flex flex-wrap items-center justify-center sm:justify-start gap-x-3 gap-y-1">
+            <div className="flex items-center space-x-2">
+              <ShieldCheck className="w-4 h-4 text-emerald-400 shrink-0" />
+              <span>
+                &copy; {currentYear} {COMPANY_CONFIG.name}. All rights reserved.
+              </span>
+            </div>
+            <span className="hidden sm:inline text-slate-600" aria-hidden="true">|</span>
             <span>
-              &copy; {currentYear} {COMPANY_CONFIG.name}. All rights reserved.
+              Powered by{' '}
+              <a
+                href="https://sagarr-2005.vercel.app"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-slate-200 hover:text-white font-semibold underline underline-offset-4 transition-colors"
+              >
+                Sagar
+              </a>
             </span>
           </div>
 
@@ -226,7 +240,6 @@ export const Footer = () => {
             <Link to="/terms-conditions" className="hover:text-white transition-colors">
               Terms & Conditions
             </Link>
-
           </div>
         </div>
       </div>
