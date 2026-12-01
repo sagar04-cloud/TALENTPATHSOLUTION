@@ -225,7 +225,7 @@ SMTP_PASS=xxxx-xxxx-xxxx-xxxx
 SMTP_TO=talentpathsolutions1@gmail.com
 
 # Analytics & Site Configuration
-VITE_SITE_URL=https://talentpathsolutions.vercel.app
+VITE_SITE_URL=https://www.talentpathsolutions.org
 VITE_GA_MEASUREMENT_ID=G-XXXXXXXXXX
 ```
 
