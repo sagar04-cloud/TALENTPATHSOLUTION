@@ -8,6 +8,7 @@ export const NotFoundPage = () => {
       <SEOHead
         title="Page Not Found (404)"
         description="The requested page could not be found. Return to Talent Path Solutions homepage."
+        noIndex
       />
 
       <section className="min-h-[70vh] flex items-center justify-center py-20 px-4 bg-brand-bgLight text-center">
