@@ -1,13 +1,19 @@
 import nodemailer from 'nodemailer';
 import dotenv from 'dotenv';
+import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
-// Ensure .env is loaded in any runtime context
+// Ensure .env is loaded in any runtime context (override stale local dev env vars when .env exists)
 try {
   const __filename = fileURLToPath(import.meta.url);
   const __dirname = path.dirname(__filename);
-  dotenv.config({ path: path.resolve(__dirname, '../.env') });
+  const envPath = path.resolve(__dirname, '../.env');
+  if (fs.existsSync(envPath)) {
+    dotenv.config({ path: envPath, override: true });
+  } else {
+    dotenv.config();
+  }
 } catch {
   dotenv.config();
 }
