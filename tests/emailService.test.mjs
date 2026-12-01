@@ -84,7 +84,7 @@ test('Email Service - Applicant Thank You Plain Text Formatting', () => {
   assert.ok(text.includes('Dear Rahul Kumar,'), 'Includes Personalized Greeting');
   assert.ok(text.includes('Data Science'), 'Includes Area of Interest');
   assert.ok(text.includes('+91 97389 29550'), 'Includes Helpline Contact');
-  assert.ok(text.includes('talentpathsolutions.com'), 'Includes Official Website');
+  assert.ok(text.includes('talentpathsolutions.org'), 'Includes Official Website');
   assert.ok(!text.includes('================================================================================'), 'No spammy 80-char ASCII banners');
 });
 
@@ -106,7 +106,7 @@ test('Email Service - Applicant Thank You HTML Formatting', () => {
   assert.ok(html.includes('Priya Sharma'), 'Includes Candidate Name');
   assert.ok(html.includes('Inquiry Confirmation'), 'Contains Transactional Header');
   assert.ok(html.includes('priya@example.com'), 'Includes Recipient Email in Body and Compliance Footer');
-  assert.ok(html.includes('talentpathsolutions.com'), 'Includes Website');
+  assert.ok(html.includes('talentpathsolutions.org'), 'Includes Website');
   assert.ok(!html.includes('linear-gradient'), 'Uses solid colors for anti-spam deliverability');
   assert.ok(!html.includes('?text='), 'No suspicious URL query redirect parameters');
 });

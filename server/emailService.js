@@ -334,7 +334,7 @@ export function formatStructuredEmailHtml(enquiry) {
           <tr>
             <td style="background-color: #f8fafc; border-top: 1px solid #e2e8f0; padding: 20px 32px; text-align: center; font-size: 12px; color: #64748b;">
               This is an automated lead notification dispatched via <strong>Google SMTP Service</strong>.<br/>
-              Talent Path Solutions • <a href="https://talentpathsolutions.com" style="color: #2563eb; text-decoration: none;">talentpathsolutions.com</a>
+              Talent Path Solutions • <a href="https://www.talentpathsolutions.org" style="color: #2563eb; text-decoration: none;">talentpathsolutions.org</a>
             </td>
           </tr>
 
@@ -420,12 +420,12 @@ export function formatThankYouEmailText(enquiry) {
     '• WhatsApp        : +91 97389 29550 (https://wa.me/919738929550)',
     `• Support Email   : ${supportEmail}`,
     '• Operating Hours : Monday – Saturday, 9:30 AM – 6:30 PM IST',
-    '• Official Website: https://talentpathsolutions.com',
+    '• Official Website: https://www.talentpathsolutions.org',
     '',
     '--------------------------------------------------',
     `You are receiving this transactional confirmation receipt because an inquiry was submitted on the Talent Path Solutions website for ${userEmail}.`,
     `If you did not submit this inquiry, please contact our support desk at ${supportEmail}.`,
-    'Talent Path Solutions • Level 4, Corporate Heights, MG Road, Bengaluru, Karnataka 560001',
+    'Talent Path Solutions • Vijayanagar, Near Vijayanagar Metro Station, Bengaluru, Karnataka 560040',
     '',
     'Warm regards,',
     'Admissions & Counseling Team',
@@ -603,10 +603,10 @@ export function formatThankYouEmailHtml(enquiry) {
             <td style="background-color: #f8fafc; border-top: 1px solid #e2e8f0; padding: 20px 30px; text-align: center; font-size: 11px; color: #64748b; line-height: 1.6;">
               <p style="margin: 0 0 6px 0;">
                 <strong>Talent Path Solutions</strong> • Higher Education & Career Advisory<br/>
-                Level 4, Corporate Heights, MG Road, Bengaluru, Karnataka 560001
+                Vijayanagar, Near Vijayanagar Metro Station, Bengaluru, Karnataka 560040
               </p>
               <p style="margin: 0 0 6px 0;">
-                You received this transactional receipt because an inquiry was submitted on our website (<a href="https://talentpathsolutions.com" style="color: #2563eb; text-decoration: underline;">talentpathsolutions.com</a>)${userEmail ? ` for <strong>${userEmail}</strong>` : ''}.
+                You received this transactional receipt because an inquiry was submitted on our website (<a href="https://www.talentpathsolutions.org" style="color: #2563eb; text-decoration: underline;">talentpathsolutions.org</a>)${userEmail ? ` for <strong>${userEmail}</strong>` : ''}.
               </p>
               <p style="margin: 0; color: #94a3b8; font-size: 10px;">
                 If you did not make this submission, please contact us at <a href="mailto:${supportEmail}" style="color: #2563eb;">${supportEmail}</a>.

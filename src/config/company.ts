@@ -77,7 +77,7 @@ export const COMPANY_CONFIG: CompanyConfig = {
     country: "India",
     postalCode: "560040",
     fullFormatted: "Vijayanagar, Near Vijayanagar Metro Station, Bengaluru, Karnataka 560040",
-    googleMapsUrl: "https://maps.google.com/?q=Talent+Path+Solutions+Vijayanagar+Bengaluru",
+    googleMapsUrl: "https://maps.app.goo.gl/ezd11qA146tXAd1C8?g_st=aw",
   },
   socialLinks: {
     linkedin: "https://www.linkedin.com/company/talent-path-solutions",
