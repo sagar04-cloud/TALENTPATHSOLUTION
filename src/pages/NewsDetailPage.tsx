@@ -80,6 +80,8 @@ export const NewsDetailPage = () => {
         title={article.seo_title || article.title}
         description={article.seo_description || article.excerpt}
         path={`/news/${article.slug}`}
+        ogType="article"
+        ogImage={article.cover_image || undefined}
         schema={{
           "@context": "https://schema.org",
           "@type": "BlogPosting",
