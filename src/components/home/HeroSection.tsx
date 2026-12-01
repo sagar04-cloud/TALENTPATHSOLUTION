@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { MessageCircle, Sparkles } from 'lucide-react';
+import { MessageCircle } from 'lucide-react';
 import { motion } from 'framer-motion';
 import { COMPANY_CONFIG } from '../../config/company';
 import { trackWhatsAppClick } from '../../lib/analytics';
@@ -33,26 +33,20 @@ export const HeroSection = () => {
       </div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-10 items-center">
           
           {/* Left Text Block with smooth staggered animation */}
           <motion.div 
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-7 space-y-6 text-left"
+            className="lg:col-span-6 space-y-6 text-left"
           >
             
-            {/* Pill Badge matching "Future Focused Learning" in reference */}
-            <motion.div 
-              whileHover={{ scale: 1.05 }}
-              className="inline-flex items-center space-x-2 px-4 py-1.5 rounded-full bg-white/90 backdrop-blur-md border border-slate-200/80 shadow-soft-sm cursor-default"
-            >
-              <span className="w-2 h-2 rounded-full bg-brand-blue animate-ping"></span>
-              <span className="font-heading font-bold text-xs text-brand-blue tracking-wide">
-                Best College Admissions • Vijayanagar, Bengaluru
-              </span>
-            </motion.div>
+            {/* Clean editorial location eyebrow */}
+            <p className="font-heading font-semibold text-xs uppercase tracking-widest text-brand-blue">
+              Vijayanagar, Bengaluru
+            </p>
 
             {/* Headline matching "Learn Smarter. Grow Faster." layout */}
             <h1 className="font-heading font-black text-5xl sm:text-6xl lg:text-7xl text-brand-darkText tracking-tight leading-[1.08]">
@@ -102,7 +96,7 @@ export const HeroSection = () => {
                   className="inline-flex items-center justify-center px-4 py-3 text-emerald-600 hover:text-emerald-700 font-semibold text-xs transition-colors"
                   title="Chat on WhatsApp"
                 >
-                  <MessageCircle className="w-4 h-4 mr-1.5 inline fill-current animate-bounce" />
+                  <MessageCircle className="w-4 h-4 mr-1.5 inline fill-current" />
                   <span className="underline underline-offset-4">Chat on WhatsApp</span>
                 </a>
               </motion.div>
@@ -110,43 +104,29 @@ export const HeroSection = () => {
 
           </motion.div>
 
-          {/* Right Visual Image Card with Floating Stats Pill matching the reference */}
+          {/* Right Visual Image Card */}
           <motion.div 
             initial={{ opacity: 0, scale: 0.95, y: 20 }}
             animate={{ opacity: 1, scale: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
-            className="lg:col-span-5 relative"
+            className="lg:col-span-6 relative"
           >
-            <div className="relative mx-auto max-w-md lg:max-w-none">
+            <div className="relative mx-auto max-w-xl lg:max-w-none">
               
-              {/* Elevated Portrait Image Card */}
-              <div className="relative rounded-3xl sm:rounded-4xl overflow-hidden shadow-soft-xl border border-white/80 bg-white p-3 hover:shadow-2xl transition-shadow duration-500 group">
-                {/* Floating Top Badge with smooth breathing levitation */}
-                <motion.div 
-                  animate={{ y: [0, 8, 0] }}
-                  transition={{ duration: 3.8, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute top-6 right-6 z-20 bg-white/95 backdrop-blur-md px-3.5 py-1.5 rounded-full border border-slate-100 shadow-soft-lg flex items-center space-x-2"
-                >
-                  <Sparkles className="w-3.5 h-3.5 text-brand-blue" />
-                  <span className="text-xs font-bold text-brand-darkText">100% Verified Pathways</span>
-                </motion.div>
-
-                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden h-[420px] sm:h-[460px]">
+              {/* Elevated Group Photo Card */}
+              <div className="relative rounded-3xl sm:rounded-4xl overflow-hidden shadow-soft-xl border border-slate-100 bg-white p-2.5 sm:p-3 hover:shadow-2xl transition-shadow duration-500 group">
+                {/* Full-width 25:12 (1600x768) container so all students & mentors fit cleanly without cropping */}
+                <div className="relative rounded-2xl sm:rounded-3xl overflow-hidden aspect-[25/12] bg-slate-100">
                   <img
-                    src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
-                    alt="Students laughing and studying in library"
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                    src="/1st%20image.jpg"
+                    alt="Talent Path Solutions students and faculty mentors in Vijayanagar, Bangalore"
+                    className="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-700 ease-out"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-slate-900/40 via-transparent to-transparent"></div>
                 </div>
 
-                {/* Floating Stat Card with Framer Motion floating levitation & Animated Counters */}
-                <motion.div 
-                  animate={{ y: [0, -10, 0] }}
-                  transition={{ duration: 4.5, repeat: Infinity, ease: "easeInOut" }}
-                  className="absolute bottom-6 left-6 right-6 bg-white/95 backdrop-blur-md rounded-2xl sm:rounded-3xl p-5 border border-slate-100 shadow-soft-xl"
-                >
-                  <div className="grid grid-cols-2 divide-x divide-slate-100 text-center">
+                {/* Stat Card docked cleanly below photo so seated students remain 100% visible */}
+                <div className="mt-3 bg-slate-50/90 rounded-2xl sm:rounded-3xl p-4 sm:p-5 border border-slate-100 shadow-soft-sm">
+                  <div className="grid grid-cols-2 divide-x divide-slate-200/80 text-center">
                     
                     <div className="pr-4">
                       <p className="font-heading font-black text-2xl sm:text-3xl text-brand-darkText">
@@ -167,7 +147,7 @@ export const HeroSection = () => {
                     </div>
 
                   </div>
-                </motion.div>
+                </div>
 
               </div>
 
