@@ -171,12 +171,14 @@ export const AboutPage = () => {
               transition={{ duration: 0.6 }}
               className="lg:col-span-6"
             >
-              <div className="relative rounded-3xl overflow-hidden shadow-soft-xl border border-slate-100 group">
-                <img
-                  src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1000&q=80"
-                  alt="Counseling and collaborative education discussion"
-                  className="w-full h-80 sm:h-96 object-cover group-hover:scale-105 transition-transform duration-700"
-                />
+              <div className="relative rounded-3xl overflow-hidden shadow-soft-xl border border-slate-100 bg-white group">
+                <div className="relative overflow-hidden aspect-[5/3] bg-slate-100">
+                  <img
+                    src="/3rd%20image.jpg"
+                    alt="Talent Path Solutions students and faculty in Bengaluru"
+                    className="w-full h-full object-cover object-center group-hover:scale-[1.02] transition-transform duration-700"
+                  />
+                </div>
                 <div className="p-6 bg-brand-navy text-white text-left relative z-10">
                   <p className="text-xs text-blue-200 font-semibold uppercase tracking-wider flex items-center">
                     <span className="w-2 h-2 rounded-full bg-emerald-400 mr-2 animate-ping"></span>

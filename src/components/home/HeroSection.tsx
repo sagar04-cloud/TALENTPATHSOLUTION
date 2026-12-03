@@ -64,23 +64,23 @@ export const HeroSection = () => {
 
             {/* Supporting Copy */}
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl font-normal">
-              Your trusted pathway to the best colleges near Vijayanagar, Bangalore with accredited undergraduate & postgraduate degrees, SSLC & PUC completion, and flexible distance education.
+              Your trusted pathway to the best colleges near Vijayanagar, Bangalore — offering accredited UG &amp; PG degrees, SSLC &amp; PUC completion, flexible distance education, and corporate recruitment &amp; placement solutions for graduates and hiring partners.
             </p>
 
             {/* Pill CTAs matching the reference design */}
             <div className="flex flex-wrap items-center gap-4 pt-2">
               <motion.div whileHover={{ scale: 1.03, y: -2 }} whileTap={{ scale: 0.97 }}>
                 <Link
-                  to="/courses"
+                  to="/recruitment"
                   className="pill-shimmer inline-flex items-center justify-center px-8 py-4 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-white bg-brand-blue hover:bg-brand-blueHover shadow-pill hover:shadow-pill-hover transition-all"
                 >
-                  <span>Start Learning</span>
+                  <span>Recruitment</span>
                 </Link>
               </motion.div>
 
               <motion.div whileHover={{ scale: 1.03, y: -2 }} whileTap={{ scale: 0.97 }}>
                 <Link
-                  to="/contact?tab=career"
+                  to="/courses"
                   className="inline-flex items-center justify-center px-8 py-4 rounded-full font-heading font-bold text-xs uppercase tracking-wider text-slate-700 bg-white/95 hover:bg-white border border-slate-200/90 shadow-soft-sm hover:shadow-soft transition-all"
                 >
                   <span>Explore Courses</span>
