@@ -150,7 +150,7 @@ export const INITIAL_NEWS: NewsArticle[] = [
 Flexible and distance degree programs, accredited by recognized higher education bodies, have emerged as a cornerstone of lifelong learning. Rather than requiring individuals to step away from full-time employment, flexible education structures provide asynchronous coursework, guided study cohorts, and strategic mentorship.
 
 At Talent Path Solutions, we work closely with students and professionals to select programs that match their career trajectory, ensuring that every enrolled hour translates to measurable career leverage.`,
-    cover_image: "https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=1200&q=80",
+    cover_image: "/4th%20image.jpg",
     category: "Education Trends",
     author: "Academic Advisory Team",
     is_published: true,

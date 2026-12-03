@@ -87,11 +87,11 @@ export const NewsPreview = () => {
                 className="bg-white rounded-3xl overflow-hidden border border-slate-100 shadow-soft hover:shadow-soft-xl transition-all duration-300 flex flex-col group"
               >
                 {/* Cover Image */}
-                <div className="relative h-48 overflow-hidden bg-slate-100">
+                <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
                   <img
                     src={article.cover_image}
                     alt={article.title}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    className="w-full h-full object-cover object-[50%_30%] group-hover:scale-[1.03] transition-transform duration-500"
                     loading="lazy"
                   />
                   <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-white/95 backdrop-blur-sm text-[10px] font-bold text-brand-darkText uppercase tracking-wider shadow-sm">

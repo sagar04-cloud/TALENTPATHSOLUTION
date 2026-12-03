@@ -140,11 +140,11 @@ export const NewsPage = () => {
                   key={article.id}
                   className="bg-white rounded-2xl overflow-hidden border border-brand-borderLight shadow-soft hover:shadow-soft-xl transition-all duration-300 flex flex-col group transform hover:-translate-y-1"
                 >
-                  <div className="relative h-48 overflow-hidden bg-slate-100">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
                     <img
                       src={article.cover_image}
                       alt={article.title}
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      className="w-full h-full object-cover object-[50%_30%] group-hover:scale-[1.03] transition-transform duration-500"
                       loading="lazy"
                     />
                     <span className="absolute top-3 left-3 px-2.5 py-1 rounded-md bg-white/90 backdrop-blur-sm text-[10px] font-bold text-brand-navy uppercase tracking-wider">
