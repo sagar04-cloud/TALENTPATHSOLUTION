@@ -165,11 +165,11 @@ export const NewsDetailPage = () => {
           
           {/* Featured Image */}
           {article.cover_image && (
-            <div className="rounded-3xl overflow-hidden border border-brand-borderLight shadow-soft-xl max-h-[480px]">
+            <div className="rounded-3xl overflow-hidden border border-brand-borderLight shadow-soft-xl max-h-[580px] bg-slate-100">
               <img
                 src={article.cover_image}
                 alt={article.title}
-                className="w-full h-full object-cover"
+                className="w-full h-full max-h-[580px] object-cover object-[50%_35%]"
               />
             </div>
           )}

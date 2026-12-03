@@ -1,7 +1,7 @@
 import type { NewsArticle } from '../types/index.ts';
 import { INITIAL_NEWS } from '../data/initialData.ts';
 
-const STORAGE_KEY = 'tps_news_v1';
+const STORAGE_KEY = 'tps_news_v2';
 
 const getStoredNews = (): NewsArticle[] => {
   try {
